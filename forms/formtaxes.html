@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrie</title>
+    <link rel="stylesheet" href="../style.css">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+</head>
+<body>
+ <nav>
+        <div class="logoContainer">
+            <div class="logo"> <img src="../logo11.jpg" alt=""></div>
+            <div class="title"> 
+                <span>ENTRIE</span>
+                <span>Your visa, your travel, your world</span>
+            </div>
+        </div>
+
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="menuNav">
+            <li><a href="../index.html"><i class="fa-solid fa-house"></i> Home </a></li>
+            <li><a href="../about.html"><i class="fa-solid fa-user"></i> About </a></li> 
+            <li>
+                <a href=""><i class="fa-solid fa-briefcase"></i> Services <i class="fa-solid fa-caret-down dropdown-icon"></i></a>
+                <ul class="dropdown">
+                  <li><a href="formvisa.html"> <i class="fa-solid fa-passport"></i> Visa</a></li>
+                  <li><a href="formtravels.html"> <i class="fa-solid fa-plane-departure"></i> Travels and flights</a></li>
+                  <li><a href="formsummer.html"><i class="fa-solid fa-globe"></i> Summer Work</a></li>
+                  <li><a href="formtaxes.html"><i class="fa-solid fa-receipt"></i> Taxes</a></li>
+                  <li><a href="formappointment.html"><i class="fa-solid fa-calendar-check"></i> Visa Appointment</a></li>
+                </ul>
+            </li>
+            <li><a href="../blog.html"><i class="fa-solid fa-envelope-open"></i>Blog</a></li>
+            <li><a href="../contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            <li><a href="#" class="btn-primary">Start Visa</a></li>
+        </ul>
+    </nav>
+
+
+
+
+  <div class="mainform-container">
+
+    <!-- 🔹 Línea 0 -->
+    <i class="fas fa-plane plane plane0-1"></i>
+    <i class="fas fa-plane plane plane0-2"></i>
+    <i class="fas fa-plane plane plane0-3"></i>
+    <i class="fas fa-plane plane plane0-4"></i>
+    <i class="fas fa-plane plane plane0-5"></i>
+
+    <!-- 🔹 Línea 1 -->
+    <i class="fas fa-plane plane plane1"></i>
+    <i class="fas fa-plane plane plane2"></i>
+    <i class="fas fa-plane plane plane3"></i>
+    <i class="fas fa-plane plane plane4"></i>
+    <i class="fas fa-plane plane plane5"></i>
+
+    <!-- 🔹 Línea 2 -->
+    <i class="fas fa-plane plane plane11"></i>
+    <i class="fas fa-plane plane plane12"></i>
+    <i class="fas fa-plane plane plane13"></i>
+    <i class="fas fa-plane plane plane14"></i>
+    <i class="fas fa-plane plane plane15"></i>
+
+    <!-- 🔹 Línea 3 -->
+    <i class="fas fa-plane plane plane19"></i>
+    <i class="fas fa-plane plane plane20"></i>
+    <i class="fas fa-plane plane plane21"></i>
+    <i class="fas fa-plane plane plane22"></i>
+    <i class="fas fa-plane plane plane23"></i>
+
+    <!-- 🔹 Línea 4 -->
+    <i class="fas fa-plane plane plane25"></i>
+    <i class="fas fa-plane plane plane26"></i>
+    <i class="fas fa-plane plane plane27"></i>
+    <i class="fas fa-plane plane plane28"></i>
+    <i class="fas fa-plane plane plane29"></i>
+
+    <!-- 🔹 Línea 5 -->
+    <i class="fas fa-plane plane plane30"></i>
+    <i class="fas fa-plane plane plane31"></i>
+    <i class="fas fa-plane plane plane32"></i>
+    <i class="fas fa-plane plane plane33"></i>
+    <i class="fas fa-plane plane plane34"></i>
+
+    <!-- 🔹 Formulario -->
+    <div class="form-container">
+      <h2>Formulario Taxes</h2>
+      <form>
+        <div class="form-grid">
+          <div>
+            <label for="primer-nombre">Primer nombre</label>
+            <input type="text" id="primer-nombre" placeholder="Primer nombre" required>
+          </div>
+          <div>
+            <label for="segundo-nombre">Segundo nombre</label>
+            <input type="text" id="segundo-nombre" placeholder="Segundo nombre">
+          </div>
+          <div>
+            <label for="primer-apellido">Primer apellido</label>
+            <input type="text" id="primer-apellido" placeholder="Primer apellido" required>
+          </div>
+          <div>
+            <label for="segundo-apellido">Segundo apellido</label>
+            <input type="text" id="segundo-apellido" placeholder="Segundo apellido">
+          </div>
+          <div>
+            <label for="tipo-id">Tipo de identificación</label>
+            <select id="tipo-id" required>
+              <option value="">Seleccionar</option>
+              <option value="dni">DNI</option>
+              <option value="cedula">Cédula</option>
+              <option value="pasaporte">Pasaporte</option>
+            </select>
+          </div>
+          <div>
+            <label for="identificacion">Número de identificación</label>
+            <input type="text" id="identificacion" placeholder="Número de identificación" required>
+          </div>
+          <div>
+            <label for="fecha-nacimiento">Fecha de nacimiento</label>
+            <input type="date" id="fecha-nacimiento" required>
+          </div>
+          <div>
+            <label for="telefono">Número de teléfono</label>
+            <input type="tel" id="telefono" placeholder="Número de teléfono" required>
+          </div>
+          <div>
+            <label for="genero">Género</label>
+            <select id="genero" required>
+              <option value="">Seleccionar</option>
+              <option value="masculino">Masculino</option>
+              <option value="femenino">Femenino</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div>
+            <label for="pais">País</label>
+            <select id="pais" required>
+              <option value="">Selecciona tu país</option>
+              <option value="ar">Argentina</option>
+              <option value="bo">Bolivia</option>
+              <option value="br">Brasil</option>
+              <option value="cl">Chile</option>
+              <option value="co">Colombia</option>
+              <option value="mx">México</option>
+              <option value="pe">Perú</option>
+              <option value="us">Estados Unidos</option>
+              <option value="ve">Venezuela</option>
+            </select>
+          </div>
+          <div>
+            <label for="estado-civil">Estado civil</label>
+            <select id="estado-civil" required>
+              <option value="">Seleccionar</option>
+              <option value="casado">Casado</option>
+              <option value="soltero">Soltero</option>
+              <option value="viudo">Viudo</option>
+            </select>
+          </div>
+          <div>
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="Email" required>
+          </div>
+          <div>
+            <button type="submit" class="btn">Enviar</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  
+
+
+<div class="footer">
+
+  <div class="contactInf">
+
+    <div class="card"> 
+    <span>Call NoW</span>
+    <span>(+566) 456-7890</span>
+    </div>
+
+      <div class="card"> 
+    <span>Call NoW</span>
+    <span>(+566) 456-7890</span>
+    </div>
+
+
+      <div class="card"> 
+    <span>Call NoW</span>
+    <span>(+566) 456-7890</span>
+    </div>
+
+ </div>
+
+
+
+
+
+ <div class="endFooter">
+
+
+
+
+   <div class="row">
+    <div class="logTitle"> 
+      <img src="../wblogo.jpeg" alt="" class="logo">
+   
+   <span >ENTRIE</span>
+   <span>Viaje diferente, vive mas!</span>
+   </div>
+   <p>Apply for Your e-Visa Today! Enjoy Quick, Secure,<br> and Simple Processing for Your Next International Travel Adventure.</p>
+
+   <ul class="socialMedia">
+    <li><i class="fa-brands fa-facebook-f"></i></li>
+    <li><i class="fa-brands fa-instagram"></i></li>
+    <li><i class="fa-brands fa-x-twitter"></i></li>
+    <li><i class="fa-brands fa-linkedin-in"></i></li>
+   </ul>
+   </div>
+
+
+
+
+
+ <div class="row">
+    <h3>Services</h3>
+      <ul>
+        <li><a href=""><i class="fa-solid fa-arrow-right"></i>Visa</a></li>
+         <li><a href=""><i class="fa-solid fa-arrow-right"></i>Migration</a></li>
+          <li><a href=""><i class="fa-solid fa-arrow-right"></i>Summer Work</a></li>
+           <li><a href=""><i class="fa-solid fa-arrow-right"></i>Taxes</a></li>
+      </ul>
+   </div>
+
+   <div class="row">
+    <h3>Explore</h3>
+      <ul>
+        <li><a href=""><i class="fa-solid fa-arrow-right"></i>Contact us</a></li>
+         <li><a href=""><i class="fa-solid fa-arrow-right"></i>Blog</a></li>
+          <li><a href=""><i class="fa-solid fa-arrow-right"></i>Coaching</a></li>
+           <li><a href=""><i class="fa-solid fa-arrow-right"></i>Visa</a></li>
+           
+      </ul>
+   </div>
+
+
+   <div class="row">
+    <h3>Location</h3>
+     <span>Click below to see location</span>
+      <a href="" class="btnLocation">View location <i class="fa-solid fa-location-dot"></i></a>
+    
+   </div>
+
+
+ </div>
+
+</div>
+
+<script src="../js.js"></script>
+</body>
+
+</html>
